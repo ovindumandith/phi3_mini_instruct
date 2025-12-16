@@ -1,0 +1,16 @@
+{
+  "config": "exact_25epoch_reproduction",
+  "model": "Phi-3-mini-4k-instruct",
+  "lora_rank": 32,
+  "learning_rate": 0.0002,
+  "epochs": 25,
+  "accuracy": 0.9826086956521739,
+  "f1_macro": 0.9717603565373896,
+  "f1_weighted": 0.9806754517082877,
+  "validation_loss": 1.5827597379684448,
+  "perplexity": 4.868372722188676,
+  "original_accuracy": 0.9797,
+  "difference": 0.2908695652173887,
+  "status": "EXCELLENT",
+  "training_time_hours": 1.0604785
+}
